@@ -1,0 +1,10 @@
+const fs = require('fs');
+const input = fs.readFileSync(0).toString().trim().split(" ");
+let [a, b, c] = input;
+a = Number(a);
+b = Number(b);
+c = Number(c);
+const sum = a + b + c;
+const avg = parseInt(sum / 3);
+console.log(sum);
+console.log(avg);
