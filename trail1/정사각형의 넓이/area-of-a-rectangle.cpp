@@ -6,6 +6,6 @@ int main() {
     cin >> N;
     int area = N * N;
     cout << area << endl;
-    if(area < 5) cout << "tiny";
+    if(N < 5) cout << "tiny";
     return 0;
 }
