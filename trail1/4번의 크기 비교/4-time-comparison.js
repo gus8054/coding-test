@@ -1,0 +1,12 @@
+const fs = require("fs");
+const input = fs.readFileSync(0).toString().trim().split("\n");
+let a = Number(input[0]);
+let [b, c, d, e] = input[1].split(" ");
+b = Number(b);
+c = Number(c);
+d = Number(d);
+e = Number(e);
+console.log(+(a > b));
+console.log(+(a > c));
+console.log(+(a > d));
+console.log(+(a > e));
