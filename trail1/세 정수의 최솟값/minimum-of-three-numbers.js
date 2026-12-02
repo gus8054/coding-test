@@ -1,3 +1,4 @@
+//https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-minimum-of-three-numbers/description
 const fs = require("fs");
 const input = fs.readFileSync(0).toString().trim().split(" ");
 let [a, b, c] = input;
@@ -7,7 +8,6 @@ c = Number(c);
 
 let minVal = a;
 if(a <= b && a <= c) minVal = a;
-else if(a <= b && a >= c) minVal = c;
-else if(a >= b && b <= c) minVal = b;
-else if(a >= b && b >= c) minVal = c;
+else if(b <= a && b <= c) minVal = b;
+else minVal = c;
 console.log(minVal);
