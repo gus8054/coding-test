@@ -3,6 +3,10 @@ const input = fs.readFileSync(0).toString().trim();
 let n = Number(input);
 let result = "";
 for(let i = 1; i <= n; i++){
+    if(i % 3 === 0){
+        result += "0 ";
+        continue;
+    }
     let target = i;
     while(target){
         const digit = target % 10;
